@@ -510,6 +510,13 @@
     "translated_at": "2026-11-28T06:03:09-03:00",
     "warnings": []
   },
+  "2026-11-29-el-examen-de-quince-minutos": {
+    "en": "the-fifteen-minute-exam",
+    "model": "sonnet",
+    "source_sha256": "993b5559f0e245127bfc3f87919a1ebd6ea793608f8ad6848e6fff9d6cab38f3",
+    "translated_at": "2026-11-29T06:02:27-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

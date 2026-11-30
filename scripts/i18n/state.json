@@ -517,6 +517,13 @@
     "translated_at": "2026-11-29T06:02:27-03:00",
     "warnings": []
   },
+  "2026-11-30-el-desacuerdo-se-muda-al-texto": {
+    "en": "disagreement-moves-into-the-text",
+    "model": "sonnet",
+    "source_sha256": "3ab3c2892eb3395ee5b0c31a33aadee9d76fbc55d9dcd4a5f98be9c5dd7738cd",
+    "translated_at": "2026-11-30T06:06:11-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

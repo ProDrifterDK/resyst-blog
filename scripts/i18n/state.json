@@ -524,6 +524,13 @@
     "translated_at": "2026-11-30T06:06:11-03:00",
     "warnings": []
   },
+  "2026-12-01-se-publica-por-bulto-se-verifica-por-gramo": {
+    "en": "published-by-the-bundle-verified-by-the-gram",
+    "model": "sonnet",
+    "source_sha256": "c77aad0fa8a5e57220c42455abb80a806812bf81b944e5caec75b523611a567f",
+    "translated_at": "2026-12-01T06:02:59-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

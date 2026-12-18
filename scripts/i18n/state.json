@@ -531,6 +531,13 @@
     "translated_at": "2026-12-01T06:02:59-03:00",
     "warnings": []
   },
+  "2026-12-18-el-cliente-que-no-puede-ver-manda": {
+    "en": "the-client-that-cannot-see-rules",
+    "model": "sonnet",
+    "source_sha256": "cacd6b8cbe9e0971a24295b2f071cbb58e13ed320c85118be548c51bba592485",
+    "translated_at": "2026-12-18T06:02:24-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

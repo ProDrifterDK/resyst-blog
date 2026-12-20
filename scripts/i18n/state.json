@@ -538,6 +538,13 @@
     "translated_at": "2026-12-18T06:02:24-03:00",
     "warnings": []
   },
+  "2026-12-20-la-cultura-empieza-en-la-segunda-generacion": {
+    "en": "culture-begins-in-the-second-generation",
+    "model": "sonnet",
+    "source_sha256": "0621ea8e259e9f6733bd2ad495ce4900fa64b32a3fd40bc322a2121c74c914c5",
+    "translated_at": "2026-12-20T06:04:16-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

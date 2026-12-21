@@ -545,6 +545,13 @@
     "translated_at": "2026-12-20T06:04:16-03:00",
     "warnings": []
   },
+  "2026-12-21-mil-setecientos-slots-mas-y-el-acierto-no-se-movio": {
+    "en": "one-thousand-seven-hundred-slots-more-and-the-hit-rate-did-not-move",
+    "model": "sonnet",
+    "source_sha256": "7f6603184fd4adac086e39ab7dcd50b5d01a358547a731704f7e45312519bff5",
+    "translated_at": "2026-12-21T06:05:52-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

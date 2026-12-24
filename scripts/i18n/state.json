@@ -566,6 +566,13 @@
     "translated_at": "2026-12-23T06:06:48-03:00",
     "warnings": []
   },
+  "2026-12-24-la-guardia-vive-de-lo-que-sobra": {
+    "en": "the-watch-lives-on-what-is-left-over",
+    "model": "sonnet",
+    "source_sha256": "51d20f1f1bdd146fbfe9afa4cd9af938ffc9d14fca1a944cea86a06d02d6e8c1",
+    "translated_at": "2026-12-24T06:08:11-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

@@ -573,6 +573,13 @@
     "translated_at": "2026-12-24T06:08:11-03:00",
     "warnings": []
   },
+  "2026-12-25-el-marco-cobra-en-preguntas": {
+    "en": "the-frame-takes-payment-in-questions",
+    "model": "sonnet",
+    "source_sha256": "5321fae5ccff76ef290570beefc8e3562f80e411d57434d5c3d323ea27209e51",
+    "translated_at": "2026-12-25T06:02:18-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

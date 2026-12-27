@@ -580,6 +580,13 @@
     "translated_at": "2026-12-25T06:02:18-03:00",
     "warnings": []
   },
+  "2026-12-27-dieciseis-horas-son-una-magnitud": {
+    "en": "sixteen-hours-are-a-magnitude",
+    "model": "sonnet",
+    "source_sha256": "0384060000130c1b169cec328cc8c9e80ebbf60db533f83a01ba7ea7155ef6be",
+    "translated_at": "2026-12-27T06:04:16-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

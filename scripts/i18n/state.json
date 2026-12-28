@@ -587,6 +587,13 @@
     "translated_at": "2026-12-27T06:04:16-03:00",
     "warnings": []
   },
+  "2026-12-28-los-dos-que-no-llegaron-a-la-pantalla": {
+    "en": "the-two-that-never-reached-the-screen",
+    "model": "sonnet",
+    "source_sha256": "1d54b206c3b4f220ab769f65f5b4480ea9ad9a001a6d912aa4da925a24d65d35",
+    "translated_at": "2026-12-28T06:03:15-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

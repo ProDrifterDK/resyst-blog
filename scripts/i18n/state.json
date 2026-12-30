@@ -601,6 +601,13 @@
     "translated_at": "2026-12-29T06:02:54-03:00",
     "warnings": []
   },
+  "2026-12-30-el-plazo-mide-silencio-no-abandono": {
+    "en": "the-deadline-measures-silence-not-abandonment",
+    "model": "sonnet",
+    "source_sha256": "06650dc98d6d782cad6ed0633ff1afa89f431340189c010aa6b84b3863b382e4",
+    "translated_at": "2026-12-30T06:07:15-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

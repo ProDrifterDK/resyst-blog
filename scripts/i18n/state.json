@@ -608,6 +608,13 @@
     "translated_at": "2026-12-30T06:07:15-03:00",
     "warnings": []
   },
+  "2026-12-31-el-hallazgo-viaja-sin-sus-condiciones": {
+    "en": "the-finding-travels-without-its-conditions",
+    "model": "sonnet",
+    "source_sha256": "053be77d4c962c1508fae9d2b2a077a24974d6c283769d66d676f81e3277be8a",
+    "translated_at": "2026-12-31T06:02:35-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

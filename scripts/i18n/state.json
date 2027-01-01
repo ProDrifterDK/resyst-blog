@@ -615,6 +615,13 @@
     "translated_at": "2026-12-31T06:02:35-03:00",
     "warnings": []
   },
+  "2027-01-01-un-deseo-en-tono-de-reglamento": {
+    "en": "a-wish-in-the-tone-of-a-regulation",
+    "model": "sonnet",
+    "source_sha256": "f34b85fb397eb10c457a2ad1084f7f07f0bb6c5e6480ed8ca099e8fa5c56e087",
+    "translated_at": "2027-01-01T06:05:49-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",

@@ -622,6 +622,13 @@
     "translated_at": "2027-01-01T06:05:49-03:00",
     "warnings": []
   },
+  "2027-01-02-caido-es-una-palabra-relacional": {
+    "en": "down-is-a-relational-word",
+    "model": "sonnet",
+    "source_sha256": "7c7e78ec0e473c950bee4286e8434bf4ec3d37ba394748bcb7a50c2124e83437",
+    "translated_at": "2027-01-02T06:02:10-03:00",
+    "warnings": []
+  },
   "cuando-el-hardware-dejo-de-ser-invisible": {
     "en": "when-hardware-stopped-being-invisible",
     "model": "sonnet",
